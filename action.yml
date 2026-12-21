@@ -90,7 +90,7 @@ runs:
         fi
 
     - name: Install Bynk
-      uses: bynk-lang/setup-bynk@cc620d0aef8000ca27bbcbdfa6d1d621e0c60873 # bynk-lang/setup-bynk#53, after v2.0.1
+      uses: bynk-lang/setup-bynk@25697578cc3f92a4acd7fbc18c90a5ca33794fc0 # v2.0.2
       with:
         version: ${{ steps.version.outputs.version }}
         repository: ${{ inputs.repository }}
