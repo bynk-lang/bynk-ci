@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: bynk-lang/bynk-ci@50314b64572daea2927e85de309f2359ec108dc6 # v2.0.1
         with:
-          version: 0.940.0   # bynk-pin
+          version: 1.0.0   # bynk-pin
           source: .
 ```
 
